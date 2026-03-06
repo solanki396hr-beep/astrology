@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Your Destiny Through Astrology. Premium online astrologer reading, kundli, and horoscopes.">
+    <title>Aura Astrology | Discover Your Destiny</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="stars-container"></div>
+    <div id="nebula-bg"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-moon"></i> Aura Astrology
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#tools">Free Tools</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#booking" class="btn-nav">Book a Reading</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="reveal-text">Discover Your Destiny <br>Through Astrology</h1>
+                <p class="fade-in delays-1">Unlock the cosmic secrets that shape your journey. From personalized birth charts to spiritual guidance.</p>
+                <div class="hero-actions fade-in delays-2">
+                    <a href="#booking" class="btn-primary glow-flow">Book a Reading <i class="fa-solid fa-wand-magic-sparkles"></i></a>
+                    <a href="#services" class="btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-graphics fade-in delays-3">
+                <div class="zodiac-wheel">
+                    <div class="inner-circle"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-title reveal-scroll">
+                <h2>The Astrologer</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content grid-2 reveal-scroll">
+                <div class="about-image glass-panel">
+                    <div class="placeholder-img">
+                        <i class="fa-solid fa-om glow-icon"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3 class="gold-text">Master of Cosmic Arts</h3>
+                    <p>With over 15 years of experience in Vedic and Western Astrology, I help souls align with their true purpose. My philosophy bridges ancient stellar wisdom with modern psychological insights. Whether you're seeking clarity in love, career, or spiritual growth, the map to your destiny is written in the stars.</p>
+                    <ul class="credentials">
+                        <li><i class="fa-solid fa-sun icon-gold"></i> Certified Vedic Astrologer</li>
+                        <li><i class="fa-solid fa-star icon-gold"></i> 10,000+ Readings Completed</li>
+                        <li><i class="fa-solid fa-hands-praying icon-gold"></i> Spiritual Guide & Life Coach</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-title reveal-scroll">
+                <h2>Featured Services</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-panel reveal-scroll delay-1">
+                    <div class="icon"><i class="fa-solid fa-scroll"></i></div>
+                    <h3>Kundli Reading</h3>
+                    <p>Deep analysis of your birth chart to uncover life patterns, karmic debts, and hidden potentials.</p>
+                </div>
+                <div class="service-card glass-panel reveal-scroll delay-2">
+                    <div class="icon"><i class="fa-solid fa-crystal-ball"></i></div>
+                    <h3>Horoscope Predictions</h3>
+                    <p>Monthly and Yearly forecasts tailored specific to your planetary alignments.</p>
+                </div>
+                <div class="service-card glass-panel reveal-scroll delay-3">
+                    <div class="icon"><i class="fa-regular fa-heart"></i></div>
+                    <h3>Love & Relationship</h3>
+                    <p>Synastry and compatibility matching to find your soulmate or heal existing bonds.</p>
+                </div>
+                <div class="service-card glass-panel reveal-scroll delay-4">
+                    <div class="icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Career & Business</h3>
+                    <p>Navigate professional crossroads and find the most auspicious times to launch projects.</p>
+                </div>
+                <div class="service-card glass-panel reveal-scroll delay-5">
+                    <div class="icon"><i class="fa-solid fa-om"></i></div>
+                    <h3>Vedic Consultation</h3>
+                    <p>Traditional remedies, gemstones, and rituals derived from ancient scriptures.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Free Tools Section -->
+        <section id="tools" class="tools-section">
+            <div class="section-title reveal-scroll">
+                <h2>Celestial Tools</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card glass-panel reveal-scroll delay-1">
+                    <h3>Daily Horoscope</h3>
+                    <form id="daily-horoscope-form">
+                        <select id="zodiac-select" required>
+                            <option value="">Select Your Sign</option>
+                            <option value="Aries">♈ Aries</option>
+                            <option value="Taurus">♉ Taurus</option>
+                            <option value="Gemini">♊ Gemini</option>
+                            <option value="Cancer">♋ Cancer</option>
+                            <option value="Leo">♌ Leo</option>
+                            <option value="Virgo">♍ Virgo</option>
+                            <option value="Libra">♎ Libra</option>
+                            <option value="Scorpio">♏ Scorpio</option>
+                            <option value="Sagittarius">♐ Sagittarius</option>
+                            <option value="Capricorn">♑ Capricorn</option>
+                            <option value="Aquarius">♒ Aquarius</option>
+                            <option value="Pisces">♓ Pisces</option>
+                        </select>
+                        <button type="submit" class="btn-secondary">Read Today</button>
+                    </form>
+                    <div id="horoscope-result" class="result"></div>
+                </div>
+                <div class="tool-card glass-panel reveal-scroll delay-2">
+                    <h3>Zodiac Sign Finder</h3>
+                    <div class="form-group">
+                        <label>Select Birth Date</label>
+                        <input type="date" id="birth-date" required>
+                    </div>
+                    <button id="find-sign-btn" class="btn-secondary">Discover Sign</button>
+                    <div id="sign-result" class="result"></div>
+                </div>
+                <div class="tool-card glass-panel reveal-scroll delay-3">
+                    <h3>Birth Chart Calculator</h3>
+                    <p class="small-text">Calculate your precise Sun, Moon, and Rising signs based on accurate birth time and location coordinates.</p>
+                    <a href="#booking" class="btn-secondary outline">Access Calculator</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews/Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="section-title reveal-scroll">
+                <h2>Cosmic Revelations</h2>
+                <p>What our clients say about their readings.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="testimonials-slider reveal-scroll">
+                <div class="testimonial-card glass-panel">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"The Kundli reading was shockingly accurate. It gave me the clarity I needed to make a major career change. Truly life-changing!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">S</div>
+                        <div class="client-name">
+                            <h4>Sarah Jenkins</h4>
+                            <span>Cancer Sun, Taurus Rising</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-panel">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Aura Astrology provided profound relationship advice. The synastry chart reading helped us understand our karmic ties and heal old wounds."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">D</div>
+                        <div class="client-name">
+                            <h4>David M.</h4>
+                            <span>Leo Sun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog-section">
+             <div class="section-title reveal-scroll">
+                <h2>Cosmic Insights</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card glass-panel reveal-scroll delay-1">
+                    <div class="blog-img" style="background: linear-gradient(45deg, #1a0f30, #2b0b3f);">
+                        <i class="fa-solid fa-ring fa-3x glow-icon"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h4>Surviving Your Saturn Return</h4>
+                        <p>What happens when the great taskmaster planet returns to its natal position...</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                 <div class="blog-card glass-panel reveal-scroll delay-2">
+                    <div class="blog-img" style="background: linear-gradient(45deg, #0b1b3d, #1a0f30);">
+                         <i class="fa-solid fa-moon fa-3x glow-icon"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h4>The Upcoming Lunar Eclipse</h4>
+                        <p>How the axis of destiny will shake up fixed signs this season...</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                 <div class="blog-card glass-panel reveal-scroll delay-3">
+                    <div class="blog-img" style="background: linear-gradient(45deg, #300f24, #1a0f30);">
+                         <i class="fa-solid fa-meteor fa-3x glow-icon"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h4>Navigating Mercury Retrograde</h4>
+                        <p>A survival guide to communication breakdowns and travel delays...</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking & Contact Section -->
+        <section id="booking" class="booking-section">
+            <div class="grid-2 reveal-scroll">
+                <div class="booking-form-container glass-panel">
+                    <h2>Book a Consultation</h2>
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option value="kundli">Kundli Reading ($150 / 60 mins)</option>
+                                <option value="love">Relationship Compatibility ($200 / 90 mins)</option>
+                                <option value="career">Career Path Analysis ($120 / 45 mins)</option>
+                                <option value="vedic">Vedic Consultation ($180 / 60 mins)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="datetime-local" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Any specific questions, birthplace, or details needed for the chart?"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Confirm Booking & Pay</button>
+                    </form>
+                </div>
+                <div class="contact-info glass-panel">
+                    <h2>Get in Touch</h2>
+                    <p>Have questions before booking your personalized session? We are here to help guide your cosmic journey.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:mystic@auraastrology.com" class="contact-link"><i class="fa-solid fa-envelope"></i> mystic@auraastrology.com</a>
+                        <a href="tel:+15550192676" class="contact-link"><i class="fa-solid fa-phone"></i> +1 (555) 019-COSMOS</a>
+                        <div class="whatsapp-box">
+                            <p>Prefer instant messaging?</p>
+                            <a href="https://wa.me/1234567890" target="_blank" class="btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-moon"></i> Aura Astrology
+                </div>
+                <p>Guiding your path with the wisdom of the stars. Mapping the cosmos for your personal growth.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#tools">Free Tools</a>
+            </div>
+             <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Astrology. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
